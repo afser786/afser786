@@ -58,4 +58,14 @@ public class UserController {
         existingUser.setPassword(null);
         return ResponseEntity.ok(existingUser);
     }
+
+    @GetMapping("/user")
+    public ResponseEntity<?> getUserDetails(@RequestParam String username) {
+        Users existingUser = userRepo.findByUsername(username);
+        if (existingUser == null) {
+            return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                    .body("User not found");
+        }
+        return null;
+    }
 }
