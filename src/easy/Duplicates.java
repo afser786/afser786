@@ -14,7 +14,7 @@ public class Duplicates {
                 duplicates.add(num);
          }
             }
-        //System.out.println(set);
+        //System.out.println(set); Afser Hussain
         System.out.println(duplicates);
 
     }
